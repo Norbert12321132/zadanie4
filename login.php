@@ -8,7 +8,7 @@ if (isset($_POST["zaloguj"])) {
     $login = $_POST["login"];
     $haslo = $_POST["haslo"];
 
-  // sprawdza nasze dane potrzebne do logowania
+ 
     if ($login == "admin" && $haslo == "1234") {
         $_SESSION["uzytkownik"] = $login;
 
